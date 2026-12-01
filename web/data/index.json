@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T10:45:44Z",
+  "generated_at": "2026-12-01T18:15:44Z",
   "total_domains": 1,
   "total_scans": 1,
   "domains": [
@@ -7,14 +7,14 @@
       "domain": "nmap.org",
       "display_name": "fmfalgun",
       "display_loc": "Chennai, India",
-      "queried_at": "2026-11-30T10:45:44.169009+00:00",
-      "last_refreshed": "2026-11-30T10:45:44Z",
+      "queried_at": "2026-12-01T18:15:44.176826+00:00",
+      "last_refreshed": "2026-12-01T18:15:44Z",
       "risk_score": 13,
       "risk_level": "LOW",
       "signals_count": 7,
       "ns_type": "self-hosted",
       "registrar_tier": "budget",
-      "age_days": 10178
+      "age_days": 10179
     }
   ]
 }
