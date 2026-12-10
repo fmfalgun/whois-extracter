@@ -1,16 +1,16 @@
 {
   "domain": "nmap.org",
-  "queried_at": "2026-12-09T13:53:47.272037+00:00",
+  "queried_at": "2026-12-10T16:06:20.712842+00:00",
   "cached": false,
   "parsed": {
     "domain": "nmap.org",
-    "queried_at": "2026-12-09T13:53:47.191857+00:00",
+    "queried_at": "2026-12-10T16:06:20.694546+00:00",
     "dates": {
       "creation": "1999-01-18T05:00:00Z",
       "updated": "2026-10-15T23:04:58Z",
       "expiry": "2032-01-18T05:00:00Z",
-      "age_days": 10187,
-      "days_to_expiry": 1865
+      "age_days": 10188,
+      "days_to_expiry": 1864
     },
     "registrar": {
       "name": "Dynadot Inc",
@@ -25,9 +25,9 @@
     "name_servers": [
       "ns2.linode.com",
       "ns4.linode.com",
+      "ns5.linode.com",
       "ns1.linode.com",
-      "ns3.linode.com",
-      "ns5.linode.com"
+      "ns3.linode.com"
     ],
     "dnssec": "unsigned",
     "contacts": {
@@ -62,12 +62,12 @@
       {
         "field": "age",
         "level": "INFO",
-        "detail": "Domain is 10187 days old (27 years)"
+        "detail": "Domain is 10188 days old (27 years)"
       },
       {
         "field": "expiry",
         "level": "INFO",
-        "detail": "Domain expires in 1865 days — stable"
+        "detail": "Domain expires in 1864 days — stable"
       },
       {
         "field": "locks",
