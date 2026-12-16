@@ -1,16 +1,16 @@
 {
   "domain": "nmap.org",
-  "queried_at": "2026-12-15T20:57:54.349895+00:00",
+  "queried_at": "2026-12-16T12:57:43.694872+00:00",
   "cached": false,
   "parsed": {
     "domain": "nmap.org",
-    "queried_at": "2026-12-15T20:57:54.276342+00:00",
+    "queried_at": "2026-12-16T12:57:43.672055+00:00",
     "dates": {
       "creation": "1999-01-18T05:00:00Z",
       "updated": "2026-10-15T23:04:58Z",
       "expiry": "2032-01-18T05:00:00Z",
-      "age_days": 10193,
-      "days_to_expiry": 1859
+      "age_days": 10194,
+      "days_to_expiry": 1858
     },
     "registrar": {
       "name": "Dynadot Inc",
@@ -23,10 +23,10 @@
       "clienttransferprohibited"
     ],
     "name_servers": [
-      "ns1.linode.com",
       "ns5.linode.com",
-      "ns4.linode.com",
       "ns2.linode.com",
+      "ns1.linode.com",
+      "ns4.linode.com",
       "ns3.linode.com"
     ],
     "dnssec": "unsigned",
@@ -62,12 +62,12 @@
       {
         "field": "age",
         "level": "INFO",
-        "detail": "Domain is 10193 days old (27 years)"
+        "detail": "Domain is 10194 days old (27 years)"
       },
       {
         "field": "expiry",
         "level": "INFO",
-        "detail": "Domain expires in 1859 days \u2014 stable"
+        "detail": "Domain expires in 1858 days \u2014 stable"
       },
       {
         "field": "locks",
@@ -98,5 +98,5 @@
   },
   "display_name": "fmfalgun",
   "display_loc": "Chennai, India",
-  "last_refreshed": "2026-12-15T20:57:54Z"
+  "last_refreshed": "2026-12-16T12:57:43Z"
 }
